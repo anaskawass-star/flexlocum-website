@@ -83,7 +83,7 @@ footer a{color:var(--mute)}
 <main id="top">
 <section class="hero"><div class="wrap">
   <div>
-    <h1>Locum coverage, arranged by a physician.</h1>
+    <h1>Locum coverage, arranged by physicians.</h1>
     <p class="lead">Flex Locum places locum tenens physicians in hospitals and clinics across the United States. Hospitals get a physician who has done that exact work. Physicians pick their own dates and know their pay before they say yes.</p>
     <div class="cta"><a class="btn" href="#contact">Request coverage</a><a class="btn alt" href="#apply">Join as a physician</a></div>
   </div>
@@ -98,7 +98,7 @@ footer a{color:var(--mute)}
   <h2>For hospitals and clinics</h2>
   <p style="max-width:40em;opacity:.92">Holiday gaps, leave coverage, a recurring week a month, or a service you can't staff. Tell us the dates and the scope; we come back with a physician and one clear rate.</p>
   <div class="cols">
-    <div><h3>Clinically matched</h3><p>A physician reviews every request, so a solo night ICU shift gets someone used to running one alone.</p></div>
+    <div><h3>Clinically matched</h3><p>One of our physicians reviews every request, so a solo night ICU shift gets someone used to running one alone.</p></div>
     <div><h3>Transparent rates</h3><p>One quoted rate per shift or day, with travel and malpractice terms written down before you sign.</p></div>
     <div><h3>Credentialing support</h3><p>We gather licenses, board certification, case logs and references in the order your medical staff office asks for them.</p></div>
     <div><h3>Short and long blocks</h3><p>From a single weekend to a year of recurring coverage, including locum-to-permanent arrangements.</p></div>
@@ -107,7 +107,7 @@ footer a{color:var(--mute)}
 
 <section class="plain" id="physicians"><div class="wrap">
   <h2>For physicians</h2>
-  <p style="max-width:40em;color:var(--mute)">Run by a physician who works locums too. Add extra income around your main job, fill a gap year, or make locums your full practice.</p>
+  <p style="max-width:40em;color:var(--mute)">Run by physicians who have worked locums themselves. Add extra income around your main job, fill a gap year, or make locums your full practice.</p>
   <div class="perks" id="perks"></div>
   <div class="cta"><a class="btn" href="#apply">Join Flex Locum</a></div>
 </div></section>
@@ -125,7 +125,7 @@ footer a{color:var(--mute)}
 <section class="plain" id="about" style="padding-top:0"><div class="wrap founder">
   <div>
     <h2>Physician-led</h2>
-    <blockquote>Founded by a board-certified physician and former medical director who has been on the hospital side of finding coverage.</blockquote>
+    <blockquote>Founded by a group of board-certified physicians, including physicians who have worked locum assignments themselves and a former medical director who has been on the hospital side of finding coverage.</blockquote>
   </div>
   <div><p class="small" style="font-size:15px">We know what a medical director needs from a locum, and what a physician wants from an agency. Honest rates and the right match, every time.</p></div>
 </div></section>
@@ -175,7 +175,7 @@ document.getElementById("spec").innerHTML=spec.map(([h,p])=>`<div><h3>${h}</h3><
 document.getElementById("spec-select").innerHTML=spec.map(([h])=>`<option>${h}</option>`).join('')+'<option>Other</option>';
 const perks=[["Your dates","Take one weekend or a full block. You say no without a penalty."],["Pay up front","You see the rate before you accept, and it doesn't change after you sign."],["Paperwork handled","We run credentialing and privileging, and help with new state licenses."],["Malpractice and travel","Coverage, travel and housing terms are written into every assignment."]];
 document.getElementById("perks").innerHTML=perks.map(([b,p])=>`<div><b>${b}</b><p>${p}</p></div>`).join('');
-const steps=[["Send the need","Dates, scope, census, EMR and any skills the unit requires."],["Get a match and a rate","A physician reviews it and we propose a candidate and one clear rate."],["Credential together","We gather everything your medical staff office needs, in their order."],["Coverage starts","We stay in touch through the assignment and line up the next block."]];
+const steps=[["Send the need","Dates, scope, census, EMR and any skills the unit requires."],["Get a match and a rate","One of our physicians reviews it and we propose a candidate and one clear rate."],["Credential together","We gather everything your medical staff office needs, in their order."],["Coverage starts","We stay in touch through the assignment and line up the next block."]];
 document.getElementById("steps").innerHTML=steps.map(([b,p])=>`<div><b>${b}</b><p>${p}</p></div>`).join('');
 document.getElementById("yr").textContent=new Date().getFullYear();
 for(const f of document.querySelectorAll("form")){
